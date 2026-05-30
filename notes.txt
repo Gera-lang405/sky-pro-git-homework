@@ -1,0 +1,10 @@
+QA Testing Notes
+
+This file contains notes for the Sky.Pro QA course.
+Branch: first_branch
+
+Topics covered:
+- Git basics
+- GitHub workflow
+- Branch management
+- Pull requests
